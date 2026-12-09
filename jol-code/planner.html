@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trip planner · Jol</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="planner">
+  <main class="page">
+    <header id="navbar"></header>
+    <a class="back-link" id="back" href="details.html">← Back to destination</a>
+
+    <section>
+      <span class="eyebrow">Trip planner</span>
+      <h1 class="h1">Plan your weekend</h1>
+      <p class="lead"><strong id="dest-name"></strong> · <span id="dest-region"></span></p>
+    </section>
+
+    <section class="two-col">
+      <div class="panel">
+        <h2 class="h3">Your trip</h2>
+        <label class="small" for="start-date">Start date</label>
+        <select class="input" id="start-date"></select>
+
+        <span class="small">Trip length</span>
+        <div class="segmented" role="group" aria-label="Trip length">
+          <button data-days="1">1 day</button>
+          <button data-days="2">2 days</button>
+          <button data-days="3">3 days</button>
+        </div>
+
+        <p id="summary"></p>
+        <div class="toast warning" id="planner-toast" hidden>Choose a start date to save your trip.</div>
+        <button class="btn btn-primary" id="save">Save trip</button>
+        <p class="small">Guests are asked to log in when they save.</p>
+      </div>
+
+      <div class="panel">
+        <h2 class="h3">Day plan</h2>
+        <div id="plan" style="display: flex; flex-direction: column; gap: var(--space-12)"></div>
+      </div>
+    </section>
+    <footer>
+      <a class="logo" href="index.html">jol.</a>
+      <p class="small">A little farther from routine.</p>
+      <nav><a href="explore.html">Explore</a><a href="explore.html">Destinations</a><a href="index.html#about">About</a></nav>
+    </footer>
+  </main>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

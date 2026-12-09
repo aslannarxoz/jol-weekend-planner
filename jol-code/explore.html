@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explore · Jol</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="explore">
+  <main class="page">
+    <header id="navbar"></header>
+
+    <section>
+      <span class="eyebrow">Explore</span>
+      <h1 class="h1">Weekend escapes near Almaty</h1>
+      <p class="lead">Six places you can reach in under five hours. Pick one to see the details and plan your trip.</p>
+    </section>
+
+    <section class="filters" aria-label="Search and filters">
+      <input class="input" id="search" type="search" placeholder="Search destinations" aria-label="Search destinations">
+      <button class="chip selected" data-type="All">All</button>
+      <button class="chip" data-type="Desert">Desert</button>
+      <button class="chip" data-type="Forest">Forest</button>
+      <button class="chip" data-type="Lake">Lake</button>
+    </section>
+
+    <section>
+      <p class="small" id="count"></p>
+      <div class="grid" id="results" style="margin-top: var(--space-16)"></div>
+      <div class="empty" id="no-results" hidden>
+        <h2 class="h3">No places match your search</h2>
+        <p class="small">Try another word or remove a filter.</p>
+        <button class="btn btn-primary" id="reset">Reset filters</button>
+      </div>
+    </section>
+    <footer>
+      <a class="logo" href="index.html">jol.</a>
+      <p class="small">A little farther from routine.</p>
+      <nav><a href="explore.html">Explore</a><a href="explore.html">Destinations</a><a href="index.html#about">About</a></nav>
+    </footer>
+  </main>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

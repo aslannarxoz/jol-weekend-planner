@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My trips · Jol</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="trips">
+  <main class="page">
+    <header id="navbar"></header>
+
+    <section>
+      <span class="eyebrow">My trips</span>
+      <h1 class="h1">Your saved trips</h1>
+      <p class="lead">Everything you planned, in one place. Open a trip on the day you leave.</p>
+    </section>
+
+    <div class="toast success" id="saved-toast" hidden>Trip saved. You can find it here any time.</div>
+
+    <section>
+      <div id="trips"></div>
+      <div class="empty" id="empty" hidden>
+        <h2 class="h3">No trips yet</h2>
+        <p class="small">Save a trip from the planner and it will show up here.</p>
+        <a class="btn btn-primary" href="explore.html">Explore destinations</a>
+      </div>
+    </section>
+
+    <dialog id="confirm">
+      <h2 class="h3">Delete this trip?</h2>
+      <p class="small" style="margin: var(--space-12) 0 var(--space-24)">This trip and its day plan will be removed from My Trips.</p>
+      <div class="dialog-actions">
+        <button class="btn btn-secondary" id="confirm-cancel">Cancel</button>
+        <button class="btn btn-danger" id="confirm-delete">Delete</button>
+      </div>
+    </dialog>
+    <footer>
+      <a class="logo" href="index.html">jol.</a>
+      <p class="small">A little farther from routine.</p>
+      <nav><a href="explore.html">Explore</a><a href="explore.html">Destinations</a><a href="index.html#about">About</a></nav>
+    </footer>
+  </main>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
