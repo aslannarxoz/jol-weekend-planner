@@ -1,6 +1,6 @@
 # Jol — Weekend Travel Planner
 
-UI/UX final project. Jol helps people in Almaty pick a weekend trip, plan it day by day and save it.
+UI/UX final project by Aslan Mukhtybaev. Jol helps people in Almaty pick a weekend trip, plan it day by day and save it.
 
 - Figma file (view): https://www.figma.com/design/uvoWOCI1yUoPufBRlQMEE6/Jol-%E2%80%94-Weekend-Travel-Planner?node-id=0-1&t=tOKVm5CBISppVhkb-1
 - Code repository: https://github.com/aslannarxoz/jol-weekend-planner
